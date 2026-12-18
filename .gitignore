@@ -1,0 +1,16 @@
+# secrets / sessions / local artifacts
+*.jar
+jar.txt
+*.cookie
+f10.jar
+.env
+.DS_Store
+__pycache__/
+*.pyc
+# raw data dumps / PII — never commit
+*dump*.xlsx
+flexicredDB*.xlsx
+c.json
+l.json
+n.json
+context.md
